@@ -1,4 +1,4 @@
-# Alpha-Band Entropy Suppression Tracks Cortical State Transitions During High Arousal
+# Alpha-Band Entropy Suppression Tracks Cortical State Transitions During High Arousal 
 
 This EEG data analysis project was developed by **Pearl Werbach** (Neuroscience, '28) and **Daniel Eybelman** (Applied Mathematics, '29) for an iGEM undergraduate computational biology symposium at UC Berkeley. The completed poster can be found in this repository.
 
